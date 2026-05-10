@@ -1,9 +1,9 @@
 /* ── RESET ── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; font-size: 16px; background: #000; }
+html { scroll-behavior: smooth; font-size: 16px; background: #09090b; }
 body {
   font-family: 'Inter', -apple-system, sans-serif;
-  background-color: #000;
+  background-color: #09090b;
   color: #ededed;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
@@ -13,9 +13,9 @@ a { text-decoration: none; color: inherit; }
 
 /* ── TOKENS ── */
 :root {
-  --bg: #000000;
-  --surface: #0a0a0a;
-  --surface-hover: #121212;
+  --bg: #09090b;
+  --surface: #18181b;
+  --surface-hover: #27272a;
   --border: rgba(255, 255, 255, 0.1);
   --border-highlight: rgba(255, 255, 255, 0.2);
   --text: #ffffff;
