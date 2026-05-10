@@ -69,7 +69,7 @@ h1, h2, h3, .serif {
   font-family: var(--font-sans);
   font-size: 1.1rem;
   letter-spacing: 0.05em;
-  text-transform: lowercase;
+  color: var(--accent);
 }
 .nav-links {
   display: flex;
